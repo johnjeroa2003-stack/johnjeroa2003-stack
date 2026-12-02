@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">About Johnson Jerald — Midnight Mirror</title>
+  <desc id="desc">A premium glassmorphism introduction panel with education, qualification, technical interests, project experience and coding challenge achievement.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030914"/>
+      <stop offset=".48" stop-color="#071b30"/>
+      <stop offset="1" stop-color="#020711"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8f2ff" stop-opacity=".105"/>
+      <stop offset=".48" stop-color="#4aa9dc" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#061526" stop-opacity=".30"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d4f3ff" stop-opacity=".75"/>
+      <stop offset=".45" stop-color="#4aaee8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#9bdfff" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4ebfff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a9e7ff"/>
+      <stop offset="1" stop-color="#4ebfff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#168bce" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#168bce" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="3"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="470" rx="28" fill="url(#bg)"/>
+  <ellipse cx="1000" cy="85" rx="320" ry="210" fill="url(#halo)" filter="url(#blur)"/>
+  <ellipse cx="160" cy="430" rx="300" ry="160" fill="#0879bd" opacity=".10" filter="url(#blur)"/>
+  <circle cx="1050" cy="120" r="130" fill="none" stroke="#80d5ff" stroke-opacity=".10"/>
+  <circle cx="1050" cy="120" r="155" fill="none" stroke="#80d5ff" stroke-opacity=".055"/>
+  <rect x="18" y="18" width="1164" height="434" rx="22" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.35"/>
+  <path d="M38 20 H1162" stroke="#e1f7ff" stroke-opacity=".20"/>
+  <path d="M30 42 V130 M1170 340 V428" stroke="#83d8ff" stroke-opacity=".36"/>
+  <path d="M70 112 H1130" stroke="url(#accent)" stroke-width="1.2"/>
+  <text x="600" y="77" text-anchor="middle" fill="#a9d9f3" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="6">PROFILE  •  PURPOSE  •  PROGRESS</text>
+  <text x="600" y="139" text-anchor="middle" fill="#f0f8ff" font-family="Georgia, 'Times New Roman', serif" font-size="39" letter-spacing="4" filter="url(#shadow)">JOHNSON JERALD A</text>
+  <text x="600" y="178" text-anchor="middle" fill="#d9efff" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3">ASPIRING DATA ANALYST  |  DATA SCIENCE ENTHUSIAST</text>
+  <text x="600" y="210" text-anchor="middle" fill="#b9d6eb" font-family="Arial, Helvetica, sans-serif" font-size="15" font-style="italic">Turning data into meaningful insights and smarter decisions.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="58" y="247" width="520" height="76" rx="13" fill="#06182a" fill-opacity=".60" stroke="#75cfff" stroke-opacity=".30"/>
+    <rect x="622" y="247" width="520" height="76" rx="13" fill="#06182a" fill-opacity=".60" stroke="#75cfff" stroke-opacity=".30"/>
+    <rect x="58" y="340" width="520" height="76" rx="13" fill="#06182a" fill-opacity=".60" stroke="#75cfff" stroke-opacity=".30"/>
+    <rect x="622" y="340" width="520" height="76" rx="13" fill="#06182a" fill-opacity=".60" stroke="#75cfff" stroke-opacity=".30"/>
+
+    <g fill="#82d7ff" font-size="11" letter-spacing="2.4">
+      <text x="82" y="274">01 / EDUCATION</text>
+      <text x="646" y="274">02 / QUALIFICATION</text>
+      <text x="82" y="367">03 / TECHNICAL INTERESTS</text>
+      <text x="646" y="367">04 / PROJECT EXPERIENCE</text>
+    </g>
+    <g fill="#edf7ff" font-size="17">
+      <text x="82" y="302">BA English Literature graduate</text>
+      <text x="646" y="302">Master Data Science Program — GUVI</text>
+      <text x="82" y="395">Python · SQL · Data Analytics · Machine Learning</text>
+      <text x="646" y="395">Developed multiple data science and analytics projects</text>
+    </g>
+  </g>
+
+  <path d="M190 434 H1010" stroke="url(#accent)" stroke-width="1"/>
+  <text x="600" y="444" text-anchor="middle" fill="#b7dff6" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.3">253+ CODING CHALLENGES  •  LEARNING CONTINUOUSLY  •  BUILDING WITH PURPOSE</text>
+  <g fill="#d8f4ff" opacity=".72">
+    <circle cx="95" cy="75" r="1.3"/><circle cx="150" cy="180" r="1"/><circle cx="1080" cy="70" r="1.2"/>
+    <circle cx="1120" cy="205" r="1"/><circle cx="90" cy="395" r="1"/><circle cx="1090" cy="390" r="1.2"/>
+  </g>
+</svg>
