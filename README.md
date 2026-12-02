@@ -29,58 +29,13 @@
 
 <div align="center">
 
-## ◈ ABOUT ME ◈
-
-*MY JOURNEY • MY SKILLS • MY AMBITION*
-
-</div>
-
-Hello! I'm **Johnson Jerald**, an aspiring Data Analyst from Tamil Nadu, India.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 / EDUCATION**
-
-BA English Literature graduate.
-
-**02 / QUALIFICATION**
-
-Master Data Science Program — GUVI.
-
-**03 / TECHNICAL INTERESTS**
-
-Python, SQL, Data Analytics and Machine Learning.
-
-</td>
-<td width="50%" valign="top">
-
-**04 / PROJECT EXPERIENCE**
-
-Developed multiple projects using data science and analytics technologies.
-
-**05 / LEARNING FOCUS**
-
-Continuously improving technical and analytical skills.
-
-**06 / ACHIEVEMENT**
-
-**253+ coding challenges completed.**
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
-*Curiosity drives exploration. Data drives decisions.*
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-about-panel.svg" width="100%" alt="Johnson Jerald - Midnight Mirror Glassmorphism About Me Panel" />
 
 </div>
 
----
-
-<div align="center">
 
 ## ◈ TECHNICAL ARSENAL ◈
 
