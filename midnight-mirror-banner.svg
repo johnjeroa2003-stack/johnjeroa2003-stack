@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Johnson Jerald — Midnight Mirror</title>
+  <desc id="desc">A premium midnight-blue glassmorphism banner for an aspiring data analyst.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020711"/>
+      <stop offset=".48" stop-color="#071a30"/>
+      <stop offset="1" stop-color="#020813"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9e8ff" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#3b9bd6" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#061526" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54c8ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a9e7ff"/>
+      <stop offset="1" stop-color="#54c8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173b5b"/>
+      <stop offset="1" stop-color="#030b16"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#37baff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#168bce" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <ellipse cx="900" cy="80" rx="360" ry="180" fill="url(#glow)" filter="url(#blur)"/>
+  <ellipse cx="250" cy="300" rx="300" ry="110" fill="#0879bd" opacity=".10" filter="url(#blur)"/>
+  <path d="M-60 265 Q120 150 285 238 T610 215 T950 202 T1270 180 L1270 390 L-60 390Z" fill="url(#mountain)" opacity=".92"/>
+  <path d="M-40 276 L105 205 190 238 300 170 405 247 520 204 630 260 760 190 890 247 1000 176 1110 238 1250 190 1250 370 -40 370Z" fill="#071629" opacity=".92"/>
+  <path d="M0 285 Q170 268 330 290 T650 282 T930 286 T1200 270 L1200 360 L0 360Z" fill="#061b2c" opacity=".9"/>
+  <path d="M0 292 Q260 285 480 300 T900 292 T1200 289" fill="none" stroke="#4fc5ff" stroke-opacity=".38" stroke-width="1.4"/>
+  <path d="M560 304 Q760 295 940 304 T1200 298" fill="none" stroke="#8bdcff" stroke-opacity=".2" stroke-width="1"/>
+  <path d="M0 318 Q230 308 420 320 T820 315 T1200 319" fill="none" stroke="#3c9dcc" stroke-opacity=".22" stroke-width="1"/>
+  <circle cx="920" cy="78" r="116" fill="none" stroke="#5bbfff" stroke-opacity=".12" stroke-width="1.2"/>
+  <circle cx="920" cy="78" r="137" fill="none" stroke="#8bdcff" stroke-opacity=".08" stroke-width="1"/>
+  <path d="M25 22 H1175 Q1182 22 1182 29 V331 Q1182 338 1175 338 H25 Q18 338 18 331 V29 Q18 22 25 22Z" fill="url(#glass)" stroke="#9bdcff" stroke-opacity=".42" stroke-width="1.2"/>
+  <path d="M38 24 H1162" stroke="#e0f6ff" stroke-opacity=".18"/>
+  <path d="M28 28 V105 M1172 255 V330" stroke="#7ed5ff" stroke-opacity=".38" stroke-width="1.2"/>
+  <path d="M250 92 H420" stroke="url(#line)" stroke-width="1.4"/>
+  <path d="M780 92 H950" stroke="url(#line)" stroke-width="1.4"/>
+  <text x="600" y="96" text-anchor="middle" fill="#b9ddf3" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="6">DATA  •  TECHNOLOGY  •  INTELLIGENCE</text>
+  <text x="600" y="166" text-anchor="middle" fill="#f1f8ff" font-family="Georgia, 'Times New Roman', serif" font-size="57" letter-spacing="7" filter="url(#shadow)">JOHNSON JERALD</text>
+  <text x="600" y="211" text-anchor="middle" fill="#e4f3ff" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="5">ASPIRING DATA ANALYST</text>
+  <path d="M370 226 H830" stroke="url(#line)" stroke-width="1"/>
+  <text x="600" y="258" text-anchor="middle" fill="#b8d7ed" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3.2">PYTHON  |  SQL  |  POWER BI  |  MACHINE LEARNING</text>
+  <circle cx="600" cy="304" r="3.2" fill="#bdeaff"/>
+  <circle cx="600" cy="304" r="12" fill="#48bfff" opacity=".28" filter="url(#soft)"/>
+  <path d="M590 304 H510 M610 304 H690" stroke="#7bd5ff" stroke-opacity=".35"/>
+  <g fill="#d9f4ff" opacity=".75">
+    <circle cx="120" cy="72" r="1.2"/><circle cx="180" cy="112" r="1"/><circle cx="1030" cy="55" r="1.2"/>
+    <circle cx="1080" cy="128" r="1"/><circle cx="100" cy="190" r=".9"/><circle cx="1090" cy="280" r="1.1"/>
+    <circle cx="310" cy="55" r=".8"/><circle cx="870" cy="40" r=".9"/>
+  </g>
+</svg>
