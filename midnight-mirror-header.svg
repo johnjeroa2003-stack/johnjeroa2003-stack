@@ -1,0 +1,88 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#020611"/>
+      <stop offset=".5" stop-color="#10243A"/>
+      <stop offset="1" stop-color="#020611"/>
+    </linearGradient>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".25" stop-color="#91AFC4"/>
+      <stop offset=".48" stop-color="#FFFFFF"/>
+      <stop offset=".72" stop-color="#8197AB"/>
+      <stop offset="1" stop-color="#F8FFFF"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".13"/>
+      <stop offset=".5" stop-color="#38BDF8" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+
+  <path d="M0 280 L430 0 H750 L290 360 H0Z"
+        fill="#38BDF8" opacity=".035"/>
+  <path d="M1000 0 L1200 0 L1200 360 L760 360Z"
+        fill="#38BDF8" opacity=".04"/>
+
+  <rect x="28" y="25" width="1144" height="310" rx="20"
+        fill="url(#glass)" stroke="#A5E9FF" stroke-opacity=".38"/>
+
+  <rect x="34" y="31" width="1132" height="298" rx="17"
+        fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+
+  <path d="M45 100 L390 30 H850 L1150 90"
+        fill="none" stroke="#FFFFFF" stroke-opacity=".13" stroke-width="2"/>
+
+  <path d="M50 270 L1150 270"
+        stroke="#38BDF8" stroke-opacity=".2"/>
+
+  <path d="M170 0 L410 360 M950 0 L760 360"
+        stroke="#FFFFFF" stroke-opacity=".045" stroke-width="2"/>
+
+  <rect x="160" y="165" width="880" height="3"
+        fill="#38BDF8" opacity=".55" filter="url(#glow)"/>
+
+  <rect x="160" y="165" width="880" height="1.5"
+        fill="url(#light)"/>
+
+  <text x="600" y="135" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="15"
+        letter-spacing="7" fill="#67DFFF">
+    DATA • TECHNOLOGY • INTELLIGENCE
+  </text>
+
+  <text x="600" y="215" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="59"
+        font-weight="bold" letter-spacing="4"
+        fill="url(#chrome)">
+    JOHNSON JERALD
+  </text>
+
+  <text x="600" y="252" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="17"
+        letter-spacing="3" fill="#B9EFFF">
+    ASPIRING DATA ANALYST
+  </text>
+
+  <text x="600" y="290" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="12"
+        letter-spacing="3" fill="#8BAFC6">
+    PYTHON  /  SQL  /  POWER BI  /  MACHINE LEARNING
+  </text>
+
+  <circle cx="95" cy="85" r="3" fill="#67DFFF"/>
+  <circle cx="1105" cy="85" r="3" fill="#67DFFF"/>
+  <circle cx="95" cy="290" r="3" fill="#67DFFF"/>
+  <circle cx="1105" cy="290" r="3" fill="#67DFFF"/>
+</svg>
