@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:102A43,50:164E63,100:38BDF8&text=JOHNSON%20JERALD&fontColor=FFFFFF&fontSize=42&fontAlignY=45&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descAlignY=68&descSize=14" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,50:164E63,100:38BDF8&height=220&section=header&text=JOHNSON%20JERALD&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descAlignY=60&descSize=15" width="100%" />
+
 
 # Johnson Jerald A
 
