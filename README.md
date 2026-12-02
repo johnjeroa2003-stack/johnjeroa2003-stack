@@ -1,20 +1,34 @@
 
 <div align="center">
 
+<!-- MIDNIGHT MIRROR HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,25:101C32,50:164E63,75:102A43,100:050B18&height=230&section=header&text=JOHNSON%20JERALD&fontColor=EAFBFF&fontSize=48&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descAlignY=60&descSize=15&stroke=38BDF8&strokeWidth=1" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,50:164E63,100:38BDF8&height=220&section=header&text=JOHNSON%20JERALD&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descAlignY=60&descSize=15" width="100%" />
+<br/>
 
+<h2>JOHNSON JERALD A</h2>
 
-# Johnson Jerald A
+<h3>✦ Aspiring Data Analyst | Data Science Enthusiast ✦</h3>
 
-### Aspiring Data Analyst | Data Science Enthusiast
+<p><i>Turning data into meaningful insights and smarter decisions.</i></p>
 
-*Turning data into meaningful insights and smarter decisions.*
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-johnjeroa2003--stack-181717?style=for-the-badge&logo=github)](https://github.com/johnjeroa2003-stack)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnjeroa2003@gmail.com)
+<a href="https://github.com/johnjeroa2003-stack">
+<img src="https://img.shields.io/badge/GITHUB-Profile-101C32?style=for-the-badge&logo=github&logoColor=EAFBFF&labelColor=050B18" />
+</a>
+
+<a href="mailto:johnjeroa2003@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-164E63?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050B18" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUSED%20ON-DATA%20%7C%20INSIGHTS%20%7C%20INTELLIGENCE-0B172A?style=flat-square&labelColor=050B18" />
 
 </div>
+
+---
 
 ---
 
