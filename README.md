@@ -122,8 +122,9 @@
 
 <sub>◈ CONSISTENCY • CONTRIBUTION • CONTINUOUS LEARNING ◈</sub>
 
-</div>
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-analytics-footer.svg" width="100%" alt="Midnight Mirror Analytics Footer"/>
 
+</div>
 
 ## ◈ LET'S CONNECT ◈
 
