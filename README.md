@@ -39,7 +39,13 @@
 
 ## ◈ TECHNICAL ARSENAL ◈
 
-*TOOLS • TECHNOLOGY • ANALYTICS*
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-technical-arsenal.svg" width="100%" alt="Johnson Jerald - Midnight Mirror Technical Arsenal" />
+
+</div>
+
 
 ### PROGRAMMING & DATA ANALYSIS
 
