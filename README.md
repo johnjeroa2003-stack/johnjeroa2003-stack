@@ -34,19 +34,55 @@
 
 ---
 
-## 👨‍💻 About Me
 
-Hello! I'm **Johnson Jerald**, an aspiring Data Analyst from Tamil Nadu, India.
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-- 🎓 BA English Literature graduate.
-- 📊 Completed **Master Data Science Program — GUVI**.
-- 🐍 Interested in Python, SQL, Data Analytics and Machine Learning.
-- 🔍 Passionate about exploring data and discovering meaningful patterns.
-- 💡 Developed multiple projects using data science and analytics technologies.
-- 🚀 Continuously learning and improving my technical skills.
-- 🏆 Completed 253+ coding challenges.
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROFILE-MIDNIGHT%20MIRROR-102A43?style=for-the-badge&labelColor=050B18&color=164E63" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="100%" align="center">
+
+### ◈ JOHNSON JERALD
+
+**Aspiring Data Analyst | Tamil Nadu, India**
+
+*Turning curiosity into insights through data, analytics and technology.*
+
+</td>
+</tr>
+</table>
+
+</div>
+
+### ◈ PROFESSIONAL BACKGROUND
+
+- 🎓 **Education:** BA English Literature graduate.
+- 📊 **Qualification:** Master Data Science Program — GUVI.
+- 🐍 **Technical Interests:** Python, SQL, Data Analytics and Machine Learning.
+- 🔍 **Data Exploration:** Passionate about discovering meaningful patterns and insights.
+- 💡 **Project Experience:** Developed multiple projects using data science and analytics technologies.
+- 🚀 **Continuous Learning:** Always improving my technical and analytical skills.
+- 🏆 **Coding Achievement:** Completed 253+ coding challenges.
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/DRIVEN%20BY-CURIOSITY%20%7C%20ANALYSIS%20%7C%20INNOVATION-0B172A?style=for-the-badge&labelColor=050B18" />
+
+</div>
 
 ---
+
 
 ## 🛠️ Technical Skills
 
