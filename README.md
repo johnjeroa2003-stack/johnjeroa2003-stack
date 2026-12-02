@@ -35,51 +35,38 @@
 ---
 
 
+
 <h2 align="center">✦ ABOUT ME ✦</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROFILE-MIDNIGHT%20MIRROR-102A43?style=for-the-badge&labelColor=050B18&color=164E63" />
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-about-me.svg"
+     width="100%"
+     alt="Johnson Jerald - Midnight Mirror About Me Panel" />
 
 </div>
 
-<br/>
+### ◈ MY PROFESSIONAL PROFILE
+
+Hello! I'm **Johnson Jerald**, an aspiring Data Analyst from Tamil Nadu, India.
+
+| AREA | BACKGROUND |
+|:---|:---|
+| Education | BA English Literature graduate |
+| Qualification | Master Data Science Program — GUVI |
+| Technical Interests | Python, SQL, Data Analytics and Machine Learning |
+| Project Experience | Multiple data science and analytics projects |
+| Learning Focus | Continuously improving technical and analytical skills |
+| Coding Achievement | **253+ coding challenges completed** |
 
 <div align="center">
 
-<table>
-<tr>
-<td width="100%" align="center">
-
-### ◈ JOHNSON JERALD
-
-**Aspiring Data Analyst | Tamil Nadu, India**
-
-*Turning curiosity into insights through data, analytics and technology.*
-
-</td>
-</tr>
-</table>
+*Curiosity drives exploration. Data drives decisions.*
 
 </div>
 
-### ◈ PROFESSIONAL BACKGROUND
+---
 
-- 🎓 **Education:** BA English Literature graduate.
-- 📊 **Qualification:** Master Data Science Program — GUVI.
-- 🐍 **Technical Interests:** Python, SQL, Data Analytics and Machine Learning.
-- 🔍 **Data Exploration:** Passionate about discovering meaningful patterns and insights.
-- 💡 **Project Experience:** Developed multiple projects using data science and analytics technologies.
-- 🚀 **Continuous Learning:** Always improving my technical and analytical skills.
-- 🏆 **Coding Achievement:** Completed 253+ coding challenges.
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DRIVEN%20BY-CURIOSITY%20%7C%20ANALYSIS%20%7C%20INNOVATION-0B172A?style=for-the-badge&labelColor=050B18" />
-
-</div>
 
 ---
 
