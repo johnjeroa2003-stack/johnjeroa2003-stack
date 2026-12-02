@@ -111,9 +111,9 @@ An agricultural data exploration project focused on discovering insights from In
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=johnjeroa2003-stack&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=johnjeroa2003-stack&theme=github_dark" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johnjeroa2003-stack&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=johnjeroa2003-stack&theme=github_dark" />
 
 <img width="95%" src="https://streak-stats.demolab.com?user=johnjeroa2003-stack&theme=tokyonight&hide_border=true" />
 
