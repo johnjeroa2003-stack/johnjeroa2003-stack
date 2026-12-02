@@ -75,60 +75,13 @@
 
 ## ◈ FEATURED PROJECTS ◈
 
-*SELECTED WORK • PRACTICAL APPLICATIONS*
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-featured-projects.svg" width="100%" alt="Johnson Jerald - Midnight Mirror Featured Projects" />
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 Multilingual Medical Support Chatbot
-
-A multilingual chatbot designed to help users interact with medical information in their preferred language.
-
-**TECHNOLOGIES**
-
-Python · Streamlit · Transformers · Translation
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Echo – Sentiment Analysis
-
-A sentiment analysis application that classifies ChatGPT reviews into positive, neutral and negative categories.
-
-**TECHNOLOGIES**
-
-Python · NLP · TF-IDF · Logistic Regression · Naive Bayes · Streamlit
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🩺 Multiple Disease Prediction
-
-A machine learning application for predicting Parkinson's, kidney and liver diseases.
-
-**TECHNOLOGIES**
-
-Python · Pandas · Scikit-learn · Streamlit
-
-</td>
-<td width="50%" valign="top">
-
-### 🌾 Agri Data Explorer
-
-An agricultural data exploration project focused on discovering insights from Indian agriculture datasets.
-
-**TECHNOLOGIES**
-
-Python · SQL · Power BI · Data Analysis
-
-</td>
-</tr>
-</table>
 
 ---
 
