@@ -1,0 +1,110 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#030815"/>
+      <stop offset=".5" stop-color="#10263D"/>
+      <stop offset="1" stop-color="#030815"/>
+    </linearGradient>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".5" stop-color="#A7C1D2"/>
+      <stop offset="1" stop-color="#F1FAFF"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity=".025"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="650" rx="24" fill="url(#bg)"/>
+
+  <path d="M0 450 L450 0 H730 L200 650 H0Z"
+        fill="#38BDF8" opacity=".035"/>
+
+  <rect x="30" y="25" width="1140" height="600" rx="22"
+        fill="url(#glass)" stroke="#67DFFF" stroke-opacity=".5"/>
+
+  <rect x="42" y="37" width="1116" height="576" rx="17"
+        fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+
+  <text x="600" y="100" text-anchor="middle"
+        fill="url(#silver)" font-family="Arial"
+        font-size="39" font-weight="bold" letter-spacing="7">
+    ABOUT ME
+  </text>
+
+  <text x="600" y="137" text-anchor="middle"
+        fill="#67DFFF" font-family="Arial"
+        font-size="13" letter-spacing="4">
+    MY JOURNEY • MY SKILLS • MY AMBITION
+  </text>
+
+  <path d="M100 165 H1100" stroke="#38BDF8" stroke-opacity=".6"/>
+
+  <text x="90" y="215" fill="#FFFFFF"
+        font-family="Arial" font-size="29" font-weight="bold">
+    JOHNSON JERALD
+  </text>
+
+  <text x="90" y="250" fill="#67DFFF"
+        font-family="Arial" font-size="18">
+    Aspiring Data Analyst
+  </text>
+
+  <text x="90" y="282" fill="#B5C9D9"
+        font-family="Arial" font-size="16">
+    Tamil Nadu, India
+  </text>
+
+  <text x="90" y="325" fill="#E2EDF5"
+        font-family="Arial" font-size="16">
+    Turning curiosity into insights through data,
+  </text>
+  <text x="90" y="350" fill="#E2EDF5"
+        font-family="Arial" font-size="16">
+    analytics and technology.
+  </text>
+
+  <path d="M600 385 V550" stroke="#67DFFF" stroke-opacity=".35"/>
+
+  <text x="90" y="420" fill="#67DFFF"
+        font-family="Arial" font-size="15" font-weight="bold"
+        letter-spacing="2">01 / EDUCATION</text>
+  <text x="90" y="455" fill="#EAF4FA"
+        font-family="Arial" font-size="16">BA English Literature graduate</text>
+
+  <text x="90" y="495" fill="#67DFFF"
+        font-family="Arial" font-size="15" font-weight="bold"
+        letter-spacing="2">02 / QUALIFICATION</text>
+  <text x="90" y="530" fill="#EAF4FA"
+        font-family="Arial" font-size="16">Master Data Science Program — GUVI</text>
+
+  <text x="650" y="420" fill="#67DFFF"
+        font-family="Arial" font-size="15" font-weight="bold"
+        letter-spacing="2">03 / TECHNICAL INTERESTS</text>
+  <text x="650" y="455" fill="#EAF4FA"
+        font-family="Arial" font-size="16">Python • SQL • Data Analytics</text>
+  <text x="650" y="482" fill="#EAF4FA"
+        font-family="Arial" font-size="16">Machine Learning</text>
+
+  <text x="650" y="525" fill="#67DFFF"
+        font-family="Arial" font-size="15" font-weight="bold"
+        letter-spacing="2">04 / PROJECTS & GROWTH</text>
+  <text x="650" y="557" fill="#EAF4FA"
+        font-family="Arial" font-size="15">Multiple data science and analytics projects</text>
+  <text x="650" y="581" fill="#EAF4FA"
+        font-family="Arial" font-size="15">Continuous technical learning</text>
+
+  <rect x="90" y="585" width="1020" height="1"
+        fill="#38BDF8" opacity=".4"/>
+
+  <text x="600" y="605" text-anchor="middle"
+        fill="#FFFFFF" font-family="Arial"
+        font-size="15" font-weight="bold" letter-spacing="2">
+    253+ CODING CHALLENGES COMPLETED
+  </text>
+</svg>
