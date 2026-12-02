@@ -172,21 +172,42 @@
 
 <!-- ═══════ END ACTIVITY SECTION ═══════ -->
 
-## ◈ LET'S CONNECT ◈
+
+<!-- ═══════ MIDNIGHT MIRROR CONTACT PANEL ═══════ -->
+
+<div align="center">
+
+<h2>◈ LET'S CONNECT ◈</h2>
+
+<p>
+  <i>Open to Data Analyst opportunities, collaborations and professional networking.</i>
+</p>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/johnsonjerald/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect%20With%20Me-0B192D?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=050B18" alt="LinkedIn"/>
+</a>
 
 <a href="mailto:johnjeroa2003@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-JOHNSON%20JERALD-102A43?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-0B192D?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=050B18" alt="Email"/>
 </a>
 
 <a href="https://github.com/johnjeroa2003-stack">
-<img src="https://img.shields.io/badge/GITHUB-JOHNJEROA2003--STACK-050B18?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-0B192D?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=050B18" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-*Learning continuously. Analysing intelligently. Building with purpose.*
+<sub>◈ BUILDING • LEARNING • ANALYSING • GROWING ◈</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:164E63,100:050B18&height=130&section=footer&stroke=38BDF8&strokeWidth=1" width="100%"/>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B18,50:164E63,100:050B18&height=3&section=footer" width="100%" alt="Midnight Mirror divider"/>
+
+</div>
+
+<!-- ═══════ END CONTACT PANEL ═══════ -->
 
 **JOHNSON JERALD A**
 
