@@ -10,7 +10,26 @@
 
 ### ✦ ASPIRING DATA ANALYST | DATA SCIENCE ENTHUSIAST ✦
 
-*Turning data into meaningful insights and smarter decisions.*
+
+<p align="center">
+  <strong>Turning raw data into meaningful insights and smarter business decisions.</strong>
+</p>
+
+<p align="center">
+  BA English Literature Graduate | Master Data Science Program — GUVI
+</p>
+
+<p align="center">
+  Building practical data analytics and machine learning projects using
+  Python, SQL, Power BI, Pandas, NumPy and Streamlit.
+</p>
+
+<p align="center">
+  <a href="mailto:johnjeroa2003@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-0B192D?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Johnson"/>
+  </a>
+</p>
+
 
 <a href="https://github.com/johnjeroa2003-stack">
 <img src="https://img.shields.io/badge/GITHUB-PROFILE-101C32?style=for-the-badge&logo=github&logoColor=EAFBFF&labelColor=050B18"/>
