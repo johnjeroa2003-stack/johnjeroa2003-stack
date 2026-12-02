@@ -126,6 +126,33 @@
 
 </div>
 
+
+<!-- ═══════ MIDNIGHT MIRROR ACTIVITY SECTION ═══════ -->
+
+<div align="center">
+
+<img
+  src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-activity-header.svg"
+  width="100%"
+  alt="Midnight Mirror Activity and Contributions"
+/>
+
+<br/>
+
+<img
+  src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/output/github-contribution-grid-snake.svg"
+  width="100%"
+  alt="Johnson Jerald GitHub Contribution Animation"
+/>
+
+<br/>
+
+<sub>◈ EVERY CONTRIBUTION REPRESENTS PROGRESS ◈</sub>
+
+</div>
+
+<!-- ═══════ END ACTIVITY SECTION ═══════ -->
+
 ## ◈ LET'S CONNECT ◈
 
 <a href="mailto:johnjeroa2003@gmail.com">
