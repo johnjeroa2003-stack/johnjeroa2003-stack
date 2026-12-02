@@ -89,21 +89,41 @@
 
 ## ◈ GITHUB ANALYTICS ◈
 
-*ACTIVITY • CONTRIBUTIONS • DEVELOPMENT*
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=johnjeroa2003-stack&theme=github_dark" />
+<div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=johnjeroa2003-stack&theme=github_dark" />
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-analytics-header.svg" width="100%" alt="Midnight Mirror GitHub Analytics"/>
 
-<br/><br/>
+<br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=johnjeroa2003-stack&theme=tokyonight&hide_border=true" />
+<table width="100%" border="1" bordercolor="#2563EB" cellpadding="12" cellspacing="0">
+<tr>
+<td align="center" width="50%" bgcolor="#081426">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=johnjeroa2003-stack&theme=github_dark" alt="GitHub Statistics"/>
+
+</td>
+<td align="center" width="50%" bgcolor="#081426">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=johnjeroa2003-stack&theme=github_dark" alt="Top Languages"/>
+
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2" bgcolor="#081426">
+
+<img width="95%" src="https://streak-stats.demolab.com?user=johnjeroa2003-stack&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<sub>◈ CONSISTENCY • CONTRIBUTION • CONTINUOUS LEARNING ◈</sub>
 
 </div>
 
----
-
-<div align="center">
 
 ## ◈ LET'S CONNECT ◈
 
