@@ -3,7 +3,9 @@
 
 <!-- MIDNIGHT MIRROR HEADER -->
 
-<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-mirror-header.svg" width="100%" alt="Johnson Jerald - Midnight Mirror Glass Header" />
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-about-me.svg"
+     width="100%"
+     alt="Johnson Jerald - Midnight Mirror About Me Panel" />
 
 
 <br/>
