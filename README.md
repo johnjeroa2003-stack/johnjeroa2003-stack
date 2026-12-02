@@ -2,7 +2,9 @@
 <div align="center">
 
 <!-- MIDNIGHT MIRROR HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,25:101C32,50:164E63,75:102A43,100:050B18&height=230&section=header&text=JOHNSON%20JERALD&fontColor=EAFBFF&fontSize=48&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descAlignY=60&descSize=15&stroke=38BDF8&strokeWidth=1" width="100%" />
+
+<img src="https://raw.githubusercontent.com/johnjeroa2003-stack/johnjeroa2003-stack/main/midnight-mirror-header.svg" width="100%" alt="Johnson Jerald - Midnight Mirror Glass Header" />
+
 
 <br/>
 
